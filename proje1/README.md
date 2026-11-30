@@ -142,3 +142,4 @@ Veri ön işleme, model karşılaştırması, hiperparametre optimizasyonu ve ay
 ---
 
 Üsküdar Üniversitesi – BIL545 Veri Madenciliğinde İleri Konular – 2026
+https://colab.research.google.com/drive/1nOTQBvIyfGgFcB3T97z9QWi_PitXS_GK

@@ -1,0 +1,8 @@
+﻿Gerçek Sınıf,Insufficient_Weight,Normal_Weight,Overweight_Level_I,Overweight_Level_II,Obesity_Type_I,Obesity_Type_II,Obesity_Type_III
+Insufficient_Weight,238,25,2,1,1,0,0
+Normal_Weight,18,210,16,19,15,4,0
+Overweight_Level_I,3,35,208,5,20,5,0
+Overweight_Level_II,4,23,6,220,18,19,0
+Obesity_Type_I,2,18,3,10,305,11,2
+Obesity_Type_II,0,6,1,8,4,278,0
+Obesity_Type_III,0,1,0,1,0,0,322
